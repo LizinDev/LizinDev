@@ -32,7 +32,14 @@ with a publication-control pilot in which a person reviews every action.
   terminal multiplexer that lets one coding agent (Claude Code, Codex or Antigravity CLI)
   hand work to another in its own tab, then checks from the transcript whether the work
   finished. Python, with an optional native build in Rust.
-- [omarchy-agent-usage](https://github.com/LizinDev/omarchy-agent-usage): usage, limits
-  and pace estimates for AI coding agents (Claude Code, Codex, Fireworks, Copilot, OpenCode, Hermes)
-  in one panel of the Omarchy desktop bar. It separates what is
-  [measured from what is estimated](https://github.com/LizinDev/omarchy-agent-usage#agents-and-where-the-numbers-come-from).
+
+### Contributions
+
+- [nvdriver](https://github.com/nvdriver/nvdriver), a clean-room Rust Linux kernel driver for NVIDIA
+  GPUs: I ran its first test on an RTX 2060 (Turing, TU106) in a VFIO passthrough guest and reported
+  the results in [issue #436](https://github.com/nvdriver/nvdriver/issues/436). The maintainers
+  accepted the report, the project's
+  [compatibility docs](https://github.com/nvdriver/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md)
+  cite it for Turing, and the result appears in Better Stack's video
+  [AI Just Unlocked My Nvidia GPU (in Rust)](https://www.youtube.com/watch?v=dP6spjRw9j0&t=353s)
+  at 5:53.
