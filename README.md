@@ -36,13 +36,3 @@ with a publication-control pilot in which a person reviews every action.
   and pace estimates for AI coding agents (Claude Code, Codex, Fireworks, Copilot, OpenCode, Hermes)
   in one panel of the Omarchy desktop bar. It separates what is
   [measured from what is estimated](https://github.com/LizinDev/omarchy-agent-usage#agents-and-where-the-numbers-come-from).
-
-### Omarchy desktop plugins
-
-- [omarchy-commit-tracker](https://github.com/LizinDev/omarchy-commit-tracker): a commit
-  graph in the Omarchy bar, with a history panel and streaks. QML front end, Python
-  collector, [tests in CI](https://github.com/LizinDev/omarchy-commit-tracker/actions/workflows/ci.yml),
-  and the [counting rules](https://github.com/LizinDev/omarchy-commit-tracker#how-it-counts)
-  written down.
-- [omarchy-gloss-bar](https://github.com/LizinDev/omarchy-gloss-bar): glossy capsules
-  drawn behind the bar's widget groups when a theme asks for them. QML.
